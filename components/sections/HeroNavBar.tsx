@@ -263,7 +263,7 @@ export function HeroNavBar(props: NavBarProps) {
           className={cn(
             "mx-auto flex h-fit w-full min-w-0 max-w-full items-center justify-between gap-[var(--space-3)] px-[var(--section-hero-nav-pad-inline-mobile)] transition-[background-color,box-shadow,border-color] duration-300 md:px-[var(--section-hero-nav-pad-inline-tablet)] lg:gap-[var(--space-4)] lg:px-[length:var(--space-4)] xl:px-[var(--section-hero-nav-pad-inline-desktop)]",
             scrolled &&
-              "bg-[color:var(--color-white)] shadow-[0_1px_0_0_rgba(16,16,16,0.08)]",
+              "bg-[color:var(--color-white)]",
           )}
         >
           <Link

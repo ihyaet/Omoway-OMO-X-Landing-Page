@@ -181,12 +181,12 @@ export function TechSpecsSection(props: TechSpecsSectionProps) {
   return (
     <section aria-labelledby="tech-specs-heading" className="relative w-full">
       <div ref={scrollRootRef} className={SCROLL_RUNWAY_CLASS}>
-        <div className="sticky top-0 z-10 flex min-h-dvh w-full min-w-0 flex-col bg-[color:var(--color-black)] px-[length:var(--space-4)] py-0 md:px-[length:var(--space-6)] min-[1025px]:px-[120px]">
+        <div className="sticky top-0 z-10 flex min-h-dvh w-full min-w-0 flex-col bg-[color:var(--color-black)] px-[length:var(--space-4)] py-0 md:px-[length:var(--space-6)] min-[1025px]:px-[80px]">
           <h2 id="tech-specs-heading" className="sr-only">
             OMO X technical specifications
           </h2>
 
-          <div className="mx-auto flex min-h-0 w-full max-w-[90rem] min-w-0 flex-1 flex-col gap-[var(--space-12)] min-[1025px]:flex-row min-[1025px]:items-stretch min-[1025px]:gap-0">
+          <div className="mx-auto flex min-h-0 w-full max-w-[90rem] min-w-0 flex-1 flex-col min-[1025px]:flex-row min-[1025px]:items-stretch">
             <div
               className="relative flex min-h-[min(40vh,20rem)] w-full min-w-0 flex-1 items-center justify-center bg-[url('/assets/techSpec.png')] bg-cover bg-center bg-no-repeat py-[length:var(--space-10)] text-[color:var(--color-white)] min-[1025px]:min-h-0 min-[1025px]:justify-start min-[1025px]:bg-contain min-[1025px]:pr-[var(--grid-gutter-desktop)]"
               aria-hidden
@@ -222,7 +222,7 @@ export function TechSpecsSection(props: TechSpecsSectionProps) {
               />
             </div>
 
-            <div className="grid h-fit w-full min-h-0 min-w-0 shrink-0 grid-cols-2 items-start auto-rows-auto gap-[var(--space-6)] px-[length:var(--space-4)] md:px-[length:var(--space-6)] min-[1025px]:pl-[80px] min-[1025px]:pr-[48px] py-[var(--space-8)] sm:gap-[var(--space-8)] md:py-[var(--space-12)] md:gap-[var(--space-10)] min-[1025px]:flex min-[1025px]:h-dvh min-[1025px]:max-h-dvh min-[1025px]:w-fit min-[1025px]:max-w-full min-[1025px]:flex-none min-[1025px]:flex-col min-[1025px]:items-stretch min-[1025px]:justify-between min-[1025px]:gap-0 min-[1025px]:self-start min-[1025px]:py-[100px]">
+            <div className="grid h-fit w-full min-h-0 min-w-0 shrink-0 grid-cols-2 items-start auto-rows-auto pl-[length:var(--space-4)] pr-[length:var(--space-4)] md:pl-[length:var(--space-8)] md:pr-[length:var(--space-6)] py-[var(--space-8)] md:py-[var(--space-12)] min-[1025px]:flex min-[1025px]:h-dvh min-[1025px]:max-h-dvh min-[1025px]:w-fit min-[1025px]:max-w-full min-[1025px]:flex-none min-[1025px]:flex-col min-[1025px]:items-stretch min-[1025px]:justify-between min-[1025px]:self-start min-[1025px]:!pl-[80px] min-[1025px]:!pr-[40px] min-[1025px]:py-[80px]">
               <div className="contents">
                 {stats.map((s, statIdx) => (
                   <div key={s.id} className="h-fit min-h-0 min-w-0 w-full max-w-full shrink-0 min-[1025px]:h-fit">

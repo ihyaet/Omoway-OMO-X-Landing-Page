@@ -258,20 +258,6 @@
   border: none;
 }
 
-/* GSAP-driven scroll scrub — see StickyScrollRevealParagraphSection */
-.revealing-paragraph-scroll {
-  --reveal: 0%;
-  background-image: linear-gradient(
-    to bottom,
-    var(--color-black) 0%,
-    var(--color-black) var(--reveal),
-    var(--color-text-secondary-light) var(--reveal),
-    var(--color-text-secondary-light) 100%
-  );
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
-}
 
 @layer utilities {
   .scrollbar-hide {
